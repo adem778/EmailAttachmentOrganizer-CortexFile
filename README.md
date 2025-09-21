@@ -30,8 +30,8 @@ The application requires the following Python libraries:
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/EmailAttachmentOrganizer.git
-    cd EmailAttachmentOrganizer
+    git clone https://github.com/adem778/EmailAttachmentOrganizer-CortexFile.git
+    cd EmailAttachmentOrganizer-CortexFiler
     ```
 2.  **Install the dependencies:**
     ```bash
